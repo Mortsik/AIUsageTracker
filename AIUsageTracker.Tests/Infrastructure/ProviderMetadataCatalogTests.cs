@@ -408,6 +408,7 @@ public class ProviderMetadataCatalogTests
         var localRuntimeProviders = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
         {
             "antigravity",
+            "claude-code-2",
             "opencode-zen",
         };
         var externalAuthProviders = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
